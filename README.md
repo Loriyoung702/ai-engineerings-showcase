@@ -1,5 +1,4 @@
 # ai-engineerings-showcase
-"A showcase project demonstrating AI-assisted development workflows"
 Project Title & Description - Clear, compelling overview
 Technologies Used - List all tools and languages
 Features - Key functionality and highlights
